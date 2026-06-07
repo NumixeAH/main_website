@@ -33,13 +33,13 @@ export const projects: Project[] = [
     status: "completed",
     tech: ["Flutter","C#", "NoSQL"],
     featuresCount: 6,
-    images: ["/projects/cocktail-app/1.jpg",
-      "/projects/cocktail-app/2.jpg",
-      "/projects/cocktail-app/3.jpg",
-      "/projects/cocktail-app/4.jpg",
-      "/projects/cocktail-app/5.jpg",
-      "/projects/cocktail-app/6.jpg",
-      "/projects/cocktail-app/7.jpg"],
+    images: ["/projects/cocktail-app/1.png",
+      "/projects/cocktail-app/2.png",
+      "/projects/cocktail-app/3.png",
+      "/projects/cocktail-app/4.png",
+      "/projects/cocktail-app/5.png",
+      "/projects/cocktail-app/6.png",
+      "/projects/cocktail-app/7.png"],
     privacySlug: "cocktail-app",
     links: [
       {
@@ -49,12 +49,12 @@ export const projects: Project[] = [
       { labelKey: "app_store", comingSoon: true },
     ],
   },
-  {
-    slug: "desktop-wpf",
-    translationKey: "desktop",
-    status: "in_progress",
-    tech: ["C#", "WPF", ".NET"],
-  },
+  // {
+  //   slug: "desktop-wpf",
+  //   translationKey: "desktop",
+  //   status: "in_progress",
+  //   tech: ["C#", "WPF", ".NET"],
+  // },
 ];
 
 export function getProjectBySlug(slug: string): Project | undefined {
