@@ -2,7 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { motion, useScroll, useMotionValueEvent } from "framer-motion";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import ThemeToggle from "./ui/ThemeToggle";
 import LangSwitch from "./ui/LangSwitch";
 import styles from "./Nav.module.css";
@@ -17,6 +17,21 @@ export default function Nav() {
     setScrolled(latest > 50);
   });
 
+  useEffect(() => {
+    document.body.style.overflow = mobileOpen ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [mobileOpen]);
+
+  const navClassName = [
+    styles.nav,
+    scrolled && !mobileOpen ? styles.scrolled : "",
+    mobileOpen ? styles.menuOpen : "",
+  ]
+    .filter(Boolean)
+    .join(" ");
+
   const links = [
     { href: "#about", label: t("about") },
     { href: "#projects", label: t("projects") },
@@ -27,12 +42,12 @@ export default function Nav() {
 
   return (
     <motion.header
-      className={`${styles.nav} ${scrolled ? styles.scrolled : ""}`}
+      className={navClassName}
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
     >
-      <div className={styles.inner}>
+      <div className={`${styles.inner} ${mobileOpen ? styles.innerMenuOpen : ""}`}>
         <a href="#" className={styles.logo}>
           SPARK<span className={styles.logoAccent}>IXE</span>
         </a>
