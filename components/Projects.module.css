@@ -1,13 +1,39 @@
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-  gap: 24px;
+.carousel {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.carouselViewport {
+  flex: 1;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.carouselTrack {
+  display: flex;
+  transition: transform 0.4s ease;
+  will-change: transform;
+}
+
+.carouselSlide {
+  flex: 0 0 calc((100% - 48px) / 3);
+  min-width: 0;
+}
+
+.carouselSlide[data-visible="2"] {
+  flex-basis: calc((100% - 24px) / 2);
+}
+
+.carouselSlide[data-visible="1"] {
+  flex-basis: 100%;
 }
 
 .card {
   display: flex;
   flex-direction: column;
   gap: 16px;
+  height: 100%;
 }
 
 .cardHeader {
@@ -103,8 +129,48 @@
   opacity: 0.75;
 }
 
-@media (max-width: 480px) {
-  .grid {
-    grid-template-columns: 1fr;
+.navButton {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--fg);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.2s ease, color 0.2s ease, opacity 0.2s ease;
+}
+
+.navButton:hover:not(:disabled) {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.navButton:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+@media (max-width: 1024px) {
+  .carouselSlide {
+    flex-basis: calc((100% - 24px) / 2);
+  }
+}
+
+@media (max-width: 640px) {
+  .carousel {
+    gap: 8px;
+  }
+
+  .navButton {
+    width: 36px;
+    height: 36px;
+  }
+
+  .carouselSlide {
+    flex-basis: 100%;
   }
 }

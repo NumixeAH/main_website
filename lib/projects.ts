@@ -60,6 +60,13 @@ export const projects: Project[] = [
       { labelKey: "visit_shenqi", url: "https://shenqi.be/" },
     ],
   },
+  {
+    slug: "timesheet-pwa",
+    translationKey: "timesheet_pwa",
+    status: "completed",
+    tech: ["PWA", "React", "TypeScript"],
+    featuresCount: 3,
+  },
   // {
   //   slug: "desktop-wpf",
   //   translationKey: "desktop",

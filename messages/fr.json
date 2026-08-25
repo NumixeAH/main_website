@@ -25,7 +25,7 @@
     "stat_founder": "Fondateur",
     "stat_stack": "Technologies",
     "stat_passion": "Passion",
-    "stat_projects_value": "3+",
+    "stat_projects_value": "4+",
     "stat_founder_value": "Numixe",
     "stat_stack_value": "10+",
     "stat_passion_value": "∞"
@@ -42,6 +42,8 @@
     "app_store": "Bientôt sur l'App Store",
     "visit_tenchibudo": "Ten Chi Budo",
     "visit_shenqi": "Shenqi",
+    "carousel_prev": "Projets précédents",
+    "carousel_next": "Projets suivants",
     "ecommerce": {
       "title": "E-Commerce + Configurateur SVG",
       "description": "Plateforme e-commerce complète avec un configurateur SVG interactif permettant la personnalisation de produits.",
@@ -73,6 +75,15 @@
       "feature_3": "Back-office admin – Gestion des utilisateurs, rôles et accès par club.",
       "feature_4": "Gestion de contenu – Publication et édition des actualités, stages et informations pratiques.",
       "feature_5": "Architecture multi-sites – Une plateforme commune alimentant trois sites distincts avec contenus et branding propres à chaque club."
+    },
+    "timesheet_pwa": {
+      "title": "PWA Timesheet — saisie vocale",
+      "tagline": "Encodez vos timesheets sur mobile ou web, avec la voix.",
+      "description": "Application PWA légère, pensée pour le téléphone mais utilisable sur le web, qui permet d'encoder des timesheets et s'intègre à un logiciel métier existant. L'accent est mis sur la saisie vocale via le micro pour gagner du temps sur le terrain.",
+      "note": "Extension mobile d'un outil métier existant",
+      "feature_1": "PWA installable – Utilisable sur téléphone comme sur navigateur, sans application native.",
+      "feature_2": "Intégration existante – Se greffe au programme métier déjà en place.",
+      "feature_3": "Saisie vocale – Dictée via le micro pour encoder les timesheets rapidement."
     },
     "desktop": {
       "title": "Application Desktop - Tablette",
