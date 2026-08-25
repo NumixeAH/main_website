@@ -49,6 +49,17 @@ export const projects: Project[] = [
       { labelKey: "app_store", comingSoon: true },
     ],
   },
+  {
+    slug: "budo-club-websites",
+    translationKey: "budo_clubs",
+    status: "completed",
+    tech: ["Next.js", "React", "TypeScript", "Node.js"],
+    featuresCount: 5,
+    links: [
+      { labelKey: "visit_tenchibudo", url: "https://www.tenchibudo.com/" },
+      { labelKey: "visit_shenqi", url: "https://shenqi.be/" },
+    ],
+  },
   // {
   //   slug: "desktop-wpf",
   //   translationKey: "desktop",

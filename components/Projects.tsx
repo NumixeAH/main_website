@@ -6,11 +6,12 @@ import AnimatedText from "./ui/AnimatedText";
 import GlowCard from "./ui/GlowCard";
 import { motion } from "framer-motion";
 import styles from "./Projects.module.css";
-import Link from "next/link";
+import { useRouter } from "next/navigation";
 
 export default function Projects() {
   const t = useTranslations("projects");
   const locale = useLocale();
+  const router = useRouter();
 
   return (
     <section id="projects" className="section" style={{ position: "relative", zIndex: 1 }}>
@@ -29,7 +30,11 @@ export default function Projects() {
 
       <div className={styles.grid}>
         {projects.map((project) => (
-          <GlowCard key={project.slug} className={styles.card}>
+          <GlowCard
+            key={project.slug}
+            className={styles.card}
+            onClick={() => router.push(`/${locale}/projects/${project.slug}`)}
+          >
             <div className={styles.cardHeader}>
               <span
                 className={`${styles.status} ${project.status === "completed" ? styles.statusCompleted : styles.statusProgress}`}
@@ -61,17 +66,13 @@ export default function Projects() {
             </p>
 
             <div className={styles.cardLinks}>
-              <Link
-                href={`/${locale}/projects/${project.slug}`}
-                className={styles.cardLink}
-              >
-                {t("view_project")} →
-              </Link>
+              <span className={styles.cardLink}>{t("view_project")} →</span>
               {project.links?.map((link) =>
                 link.comingSoon ? (
                   <span
                     key={link.labelKey}
                     className={styles.cardLinkComingSoon}
+                    onClick={(e) => e.stopPropagation()}
                   >
                     {t(link.labelKey)}
                   </span>
@@ -82,6 +83,7 @@ export default function Projects() {
                     target="_blank"
                     rel="noopener noreferrer"
                     className={styles.cardLinkExternal}
+                    onClick={(e) => e.stopPropagation()}
                   >
                     {t(link.labelKey)} ↗
                   </a>

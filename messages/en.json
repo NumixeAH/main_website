@@ -40,6 +40,8 @@
     "view_svg_demo": "View SVG demo",
     "play_store": "Google Play",
     "app_store": "Coming soon on the App Store",
+    "visit_tenchibudo": "Ten Chi Budo",
+    "visit_shenqi": "Shenqi",
     "ecommerce": {
       "title": "E-Commerce + SVG Configurator",
       "description": "Full e-commerce platform with an interactive SVG configurator enabling product customization.",
@@ -60,6 +62,17 @@
       "drink_responsibly": "Always drink responsibly.",
       "support_contact": "Support / contact: support_shake_it@sparkixe.com",
       "support_email": "support_shake_it@sparkixe.com"
+    },
+    "budo_clubs": {
+      "title": "Ten Chi Budo & Shenqi club websites",
+      "tagline": "Three showcase websites for martial arts and health clubs, with an admin back-office to manage members, news and content.",
+      "description": "Development of three websites for clubs affiliated with the Tokushima Budo Council, including Ten Chi Budo (Aikido, Kendo, Jodo) and Shenqi (Tai Chi, Qi Gong). Each site presents disciplines, dojos, schedules and news. An admin area lets club managers handle users, publish news, organise workshops and maintain club data.",
+      "note": "Affiliated with the Tokushima Budo Council",
+      "feature_1": "Public multilingual sites – Arts, dojos, schedules, news and contact form for each club.",
+      "feature_2": "Member area – Secure login for practitioners and club managers.",
+      "feature_3": "Admin back-office – User, role and per-club access management.",
+      "feature_4": "Content management – Publish and edit news, workshops and practical information.",
+      "feature_5": "Multi-site architecture – One shared platform powering three distinct sites with per-club content and branding."
     },
     "desktop": {
       "title": "Desktop App - Tablet",
@@ -138,6 +151,8 @@
     "view_svg_demo": "View SVG demo",
     "play_store": "Google Play",
     "app_store": "Coming soon on the App Store",
+    "visit_tenchibudo": "Ten Chi Budo",
+    "visit_shenqi": "Shenqi",
     "links": "Links",
     "screenshots": "Screenshots",
     "privacy": "Privacy policy",

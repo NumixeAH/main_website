@@ -40,6 +40,8 @@
     "view_svg_demo": "Voir la démo SVG",
     "play_store": "Google Play",
     "app_store": "Bientôt sur l'App Store",
+    "visit_tenchibudo": "Ten Chi Budo",
+    "visit_shenqi": "Shenqi",
     "ecommerce": {
       "title": "E-Commerce + Configurateur SVG",
       "description": "Plateforme e-commerce complète avec un configurateur SVG interactif permettant la personnalisation de produits.",
@@ -60,6 +62,17 @@
       "drink_responsibly": "Bois toujours de façon responsable.",
       "support_contact": "Support / contact : support_shake_it@sparkixe.com",
       "support_email": "support_shake_it@sparkixe.com"
+    },
+    "budo_clubs": {
+      "title": "Sites web clubs Ten Chi Budo & Shenqi",
+      "tagline": "Trois sites vitrines pour des clubs d'arts martiaux et de santé, avec back-office admin pour gérer membres, actualités et contenus.",
+      "description": "Création de trois sites web pour des clubs affiliés au Tokushima Budo Council, notamment Ten Chi Budo (Aïkido, Kendo, Jodo) et Shenqi (Tai Chi, Qi Gong). Chaque site présente les disciplines, les dojos, les horaires et les actualités. Un espace admin permet aux responsables de gérer les utilisateurs, publier des news, organiser les stages et maintenir les données du club.",
+      "note": "Affiliés au Tokushima Budo Council",
+      "feature_1": "Sites publics multilingues – Présentation des arts, dojos, horaires, actualités et formulaire de contact pour chaque club.",
+      "feature_2": "Espace membres – Connexion sécurisée pour les pratiquants et responsables de club.",
+      "feature_3": "Back-office admin – Gestion des utilisateurs, rôles et accès par club.",
+      "feature_4": "Gestion de contenu – Publication et édition des actualités, stages et informations pratiques.",
+      "feature_5": "Architecture multi-sites – Une plateforme commune alimentant trois sites distincts avec contenus et branding propres à chaque club."
     },
     "desktop": {
       "title": "Application Desktop - Tablette",
@@ -138,6 +151,8 @@
     "view_svg_demo": "Voir la démo SVG",
     "play_store": "Google Play",
     "app_store": "Bientôt sur l'App Store",
+    "visit_tenchibudo": "Ten Chi Budo",
+    "visit_shenqi": "Shenqi",
     "links": "Liens",
     "screenshots": "Captures d'écran",
     "privacy": "Politique de confidentialité",
