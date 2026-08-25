@@ -11,7 +11,7 @@ import {
 } from "@/lib/privacy-docs";
 import { hasDeleteAccountPage } from "@/lib/delete-account-apps";
 import { getProjectBySlug } from "@/lib/projects";
-import { routing } from "@/i18n/routing";
+import { hreflangLanguages } from "@/lib/hreflang";
 import { getSiteUrl } from "@/lib/site-url";
 import styles from "./page.module.css";
 
@@ -41,17 +41,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     : t("privacy_title");
   const canonicalPath = `/${locale}/privacy/${appSlug}`;
 
-  const languages: Record<string, string> = {
-    "x-default": `${base}/${routing.defaultLocale}/privacy/${appSlug}`,
-  };
-  for (const l of routing.locales) {
-    languages[l] = `${base}/${l}/privacy/${appSlug}`;
-  }
-
   return {
     title,
     description,
-    alternates: { canonical: canonicalPath, languages },
+    alternates: {
+      canonical: canonicalPath,
+      languages: hreflangLanguages(`/privacy/${appSlug}`),
+    },
     openGraph: {
       title,
       description,

@@ -4,11 +4,14 @@ import { getMessages, getTranslations } from "next-intl/server";
 import { ThemeProvider } from "next-themes";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
+import { hreflangLanguages } from "@/lib/hreflang";
 import { getSiteUrl } from "@/lib/site-url";
 import Nav from "@/components/Nav";
 import SparkBackground from "@/components/ui/SparkBackground";
 import PageTransition from "@/components/ui/PageTransition";
 import "../globals.css";
+
+const SITE_ICON = "/images/yellowStar.png";
 
 type Props = {
   children: React.ReactNode;
@@ -22,20 +25,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const title = t("title");
   const description = t("description");
 
-  const languages: Record<string, string> = {
-    "x-default": `${base}/${routing.defaultLocale}`,
-  };
-  for (const l of routing.locales) {
-    languages[l] = `${base}/${l}`;
-  }
-
   return {
     metadataBase: new URL(base),
     title,
     description,
+    icons: {
+      icon: [{ url: SITE_ICON, type: "image/png" }],
+      apple: SITE_ICON,
+    },
     alternates: {
       canonical: `/${locale}`,
-      languages,
+      languages: hreflangLanguages(""),
     },
     openGraph: {
       title,
@@ -44,11 +44,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       siteName: "Sparkixe",
       type: "website",
       locale: locale === "fr" ? "fr_FR" : "en_US",
+      images: [{ url: SITE_ICON }],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
+      images: [SITE_ICON],
     },
   };
 }

@@ -5,8 +5,7 @@ import Link from "next/link";
 import Footer from "@/components/Footer";
 import { hasDeleteAccountPage, deleteAccountAppSlugs } from "@/lib/delete-account-apps";
 import { getProjectBySlug } from "@/lib/projects";
-import { routing } from "@/i18n/routing";
-import { getSiteUrl } from "@/lib/site-url";
+import { hreflangLanguages } from "@/lib/hreflang";
 import styles from "./page.module.css";
 
 type Props = {
@@ -24,22 +23,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const pt = await getTranslations({ locale, namespace: "projects" });
   const project = getProjectBySlug(appSlug);
   const appTitle = project ? pt(`${project.translationKey}.title`) : appSlug;
-  const base = getSiteUrl();
   const title = `${t("title")} — ${appTitle}`;
   const description = t("subtitle");
   const canonicalPath = `/${locale}/privacy/${appSlug}/delete-account`;
 
-  const languages: Record<string, string> = {
-    "x-default": `${base}/${routing.defaultLocale}/privacy/${appSlug}/delete-account`,
-  };
-  for (const l of routing.locales) {
-    languages[l] = `${base}/${l}/privacy/${appSlug}/delete-account`;
-  }
-
   return {
     title,
     description,
-    alternates: { canonical: canonicalPath, languages },
+    alternates: {
+      canonical: canonicalPath,
+      languages: hreflangLanguages(`/privacy/${appSlug}/delete-account`),
+    },
     openGraph: {
       title,
       description,

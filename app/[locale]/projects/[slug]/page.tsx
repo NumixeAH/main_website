@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
-import { routing } from "@/i18n/routing";
 import { getProjectBySlug, projects } from "@/lib/projects";
+import { hreflangLanguages } from "@/lib/hreflang";
 import { getSiteUrl } from "@/lib/site-url";
 import { projectCreativeWorkJsonLd } from "@/lib/seo-jsonld";
 import ProjectPageClient from "./ProjectPageClient";
@@ -32,12 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ? `${base}${project.images[0]}`
     : undefined;
 
-  const languages: Record<string, string> = {
-    "x-default": `${base}/${routing.defaultLocale}/projects/${slug}`,
-  };
-  for (const l of routing.locales) {
-    languages[l] = `${base}/${l}/projects/${slug}`;
-  }
+  const languages = hreflangLanguages(`/projects/${slug}`);
 
   return {
     title: pageTitle,
