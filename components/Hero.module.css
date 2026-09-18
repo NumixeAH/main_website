@@ -30,6 +30,15 @@
   letter-spacing: -0.02em;
   line-height: 1;
   margin-bottom: 24px;
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: baseline;
+}
+
+.titlePart {
+  display: inline-flex;
+  white-space: nowrap;
 }
 
 .titleAccent {
@@ -113,6 +122,12 @@
 }
 
 @media (max-width: 480px) {
+  .title {
+    flex-wrap: wrap;
+    font-size: clamp(2.8rem, 14vw, 3.5rem);
+    gap: 0 0.05em;
+  }
+
   .ctas {
     flex-direction: column;
     align-items: center;

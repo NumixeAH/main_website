@@ -37,19 +37,34 @@ export default function Hero() {
         </motion.p>
 
         <h1 className={styles.title}>
-          {brandName.split("").map((letter, i) => (
-            <motion.span
-              key={i}
-              custom={i}
-              variants={letterVariants}
-              initial="hidden"
-              animate="visible"
-              className={i >= 5 ? styles.titleAccent : ""}
-              style={{ display: "inline-block", perspective: "500px" }}
-            >
-              {letter}
-            </motion.span>
-          ))}
+          <span className={styles.titlePart}>
+            {brandName.slice(0, 5).split("").map((letter, i) => (
+              <motion.span
+                key={i}
+                custom={i}
+                variants={letterVariants}
+                initial="hidden"
+                animate="visible"
+                style={{ display: "inline-block", perspective: "500px" }}
+              >
+                {letter}
+              </motion.span>
+            ))}
+          </span>
+          <span className={`${styles.titlePart} ${styles.titleAccent}`}>
+            {brandName.slice(5).split("").map((letter, i) => (
+              <motion.span
+                key={i + 5}
+                custom={i + 5}
+                variants={letterVariants}
+                initial="hidden"
+                animate="visible"
+                style={{ display: "inline-block", perspective: "500px" }}
+              >
+                {letter}
+              </motion.span>
+            ))}
+          </span>
         </h1>
 
         <motion.p

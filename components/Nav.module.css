@@ -43,6 +43,7 @@
   font-weight: 800;
   font-size: 1.4rem;
   letter-spacing: 0.05em;
+  white-space: nowrap;
 }
 
 .logoAccent {
@@ -103,6 +104,13 @@
   height: 2px;
   background: var(--fg);
   border-radius: 2px;
+}
+
+@media (max-width: 480px) {
+  .logo {
+    font-size: 1.1rem;
+    letter-spacing: 0.03em;
+  }
 }
 
 @media (max-width: 768px) {
