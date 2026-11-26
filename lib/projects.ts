@@ -67,6 +67,20 @@ export const projects: Project[] = [
     tech: ["PWA", "React", "TypeScript"],
     featuresCount: 3,
   },
+  {
+    slug: "www-dm",
+    translationKey: "www_dm",
+    status: "completed",
+    tech: ["Next.js", "React", "TypeScript"],
+    featuresCount: 4,
+    links: [{ labelKey: "visit_site", url: "https://www.dm.sparkixe.com/" }],
+    images: [
+      "/projects/www-dm/1.jpg",
+      "/projects/www-dm/2.jpg",
+      "/projects/www-dm/3.jpg",
+      "/projects/www-dm/4.jpg",
+    ],
+  },
   // {
   //   slug: "desktop-wpf",
   //   translationKey: "desktop",

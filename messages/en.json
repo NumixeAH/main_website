@@ -25,7 +25,7 @@
     "stat_founder": "Founder",
     "stat_stack": "Technologies",
     "stat_passion": "Passion",
-    "stat_projects_value": "4+",
+    "stat_projects_value": "5+",
     "stat_founder_value": "Numixe",
     "stat_stack_value": "10+",
     "stat_passion_value": "∞"
@@ -75,6 +75,16 @@
       "feature_3": "Admin back-office – User, role and per-club access management.",
       "feature_4": "Content management – Publish and edit news, workshops and practical information.",
       "feature_5": "Multi-site architecture – One shared platform powering three distinct sites with per-club content and branding."
+    },
+    "www_dm": {
+      "title": "www.dm — Why Would you Want to Date Me",
+      "tagline": "A QR on the shirt, a phone scan, one question: why would you want to date me?",
+      "description": "A site meant to be opened from a QR code on a t-shirt (poster, card, etc.): scan with your phone and land on a profile built around « why would you want to date me? ». Animated landing, character pages, all optimized for mobile right after the scan.",
+      "note": "QR → mobile scan — dm.sparkixe.com",
+      "feature_1": "Immersive landing – Animated title, polished layout and a cheeky tone from the first scroll.",
+      "feature_2": "Profiles – Dedicated pages to showcase a character (bio, interests, call-to-action).",
+      "feature_3": "QR on apparel – Print the code on a shirt or other material; visitors scan and go straight to the site.",
+      "feature_4": "EN / FR and theme – Language toggle and light / dark mode with saved preference."
     },
     "timesheet_pwa": {
       "title": "Timesheet PWA — voice input",

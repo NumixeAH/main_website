@@ -25,7 +25,7 @@
     "stat_founder": "Fondateur",
     "stat_stack": "Technologies",
     "stat_passion": "Passion",
-    "stat_projects_value": "4+",
+    "stat_projects_value": "5+",
     "stat_founder_value": "Numixe",
     "stat_stack_value": "10+",
     "stat_passion_value": "∞"
@@ -75,6 +75,16 @@
       "feature_3": "Back-office admin – Gestion des utilisateurs, rôles et accès par club.",
       "feature_4": "Gestion de contenu – Publication et édition des actualités, stages et informations pratiques.",
       "feature_5": "Architecture multi-sites – Une plateforme commune alimentant trois sites distincts avec contenus et branding propres à chaque club."
+    },
+    "www_dm": {
+      "title": "www.dm — Why Would you Want to Date Me",
+      "tagline": "Un QR sur le t-shirt, un scan avec le tel, une question : pourquoi voudrais-tu me dater ?",
+      "description": "Site fait pour être ouvert via un QR code imprimé sur un t-shirt (ou affiche, carte, etc.) : on scanne avec le téléphone et on arrive sur un profil avec la question « pourquoi voudrais-tu me dater ? ». Landing animée, fiches personnage, tout est pensé pour la lecture mobile après le scan.",
+      "note": "QR → scan mobile — dm.sparkixe.com",
+      "feature_1": "Landing immersive – Titre animé, mise en page soignée et ton décalé pour accrocher dès l’arrivée.",
+      "feature_2": "Profils – Pages dédiées pour présenter un personnage (bio, centres d’intérêt, call-to-action).",
+      "feature_3": "QR sur textile – Code à imprimer sur un t-shirt ou autre support ; le visiteur scanne et arrive directement sur le site.",
+      "feature_4": "FR / EN et thème – Changement de langue et mode clair / sombre avec préférence mémorisée."
     },
     "timesheet_pwa": {
       "title": "PWA Timesheet — saisie vocale",
