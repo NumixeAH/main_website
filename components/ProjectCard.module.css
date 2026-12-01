@@ -1,0 +1,246 @@
+.card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 40px;
+  height: 100%;
+  min-height: 500px;
+  padding: 40px;
+  border-radius: 28px;
+  overflow: hidden;
+  background: var(--card);
+  border: 1px solid var(--border);
+  transition: border-color 0.4s ease;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(70% 60% at 0% 0%, color-mix(in srgb, var(--project-color) 16%, transparent), transparent 70%);
+}
+
+.card:hover {
+  border-color: color-mix(in srgb, var(--project-color) 55%, var(--border));
+}
+
+.info {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.index {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--project-color);
+  margin-right: 6px;
+}
+
+.index span {
+  color: var(--fg-muted);
+  font-weight: 500;
+}
+
+.category,
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 5px 12px;
+  border-radius: 999px;
+}
+
+.category {
+  color: var(--project-color);
+  background: color-mix(in srgb, var(--project-color) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--project-color) 30%, transparent);
+}
+
+.status {
+  color: var(--fg-muted);
+  border: 1px solid var(--border);
+}
+
+.statusDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.statusCompleted .statusDot {
+  background: #22c55e;
+  box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.6);
+  animation: pulse 2.4s ease-out infinite;
+}
+
+.statusProgress .statusDot {
+  background: var(--accent);
+}
+
+.title {
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.title a {
+  background-image: linear-gradient(var(--project-color), var(--project-color));
+  background-size: 0% 3px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size 0.4s ease;
+}
+
+.card:hover .title a {
+  background-size: 100% 3px;
+}
+
+.summary {
+  color: var(--fg-muted);
+  font-size: 1.02rem;
+  line-height: 1.7;
+}
+
+.tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+}
+
+.tech li {
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--bg-secondary);
+  color: var(--fg-muted);
+  border: 1px solid var(--border);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+.primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #fff;
+  background: var(--project-color);
+  box-shadow: 0 10px 30px -10px var(--project-color);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.primary svg {
+  transition: transform 0.3s ease;
+}
+
+.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 36px -8px var(--project-color);
+}
+
+.primary:hover svg {
+  transform: translateX(4px);
+}
+
+.secondary {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--fg);
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.secondary:hover {
+  color: var(--project-color);
+  border-color: currentColor;
+}
+
+.comingSoon {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--fg-muted);
+  opacity: 0.75;
+}
+
+.visual {
+  position: relative;
+  min-height: 380px;
+}
+
+.visualLink {
+  display: block;
+  height: 100%;
+}
+
+.tilt {
+  height: 100%;
+  border-radius: 20px;
+  transform-style: preserve-3d;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.6); }
+  70% { box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+}
+
+@media (max-width: 899px) {
+  .card {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    min-height: 0;
+    padding: 20px;
+    border-radius: 22px;
+  }
+
+  .visual {
+    order: -1;
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+  }
+
+  .title {
+    font-size: 1.45rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .visual {
+    aspect-ratio: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .statusCompleted .statusDot {
+    animation: none;
+  }
+}

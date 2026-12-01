@@ -33,6 +33,17 @@
   "projects": {
     "title": "Projects",
     "subtitle": "What I've been working on.",
+    "eyebrow": "Selected work",
+    "carousel_prev": "Previous project",
+    "carousel_next": "Next project",
+    "category_ecommerce": "E-commerce",
+    "category_mobile": "Mobile app",
+    "category_web": "Web platform",
+    "category_pwa": "PWA",
+    "category_site": "Website",
+    "cta_title": "Your project could be next.",
+    "cta_text": "Website, mobile app or business tool: let's talk about what you want to build.",
+    "cta_button": "Start a project",
     "status_completed": "Completed",
     "status_in_progress": "In Progress",
     "view_project": "View project",
@@ -42,15 +53,16 @@
     "app_store": "Coming soon on the App Store",
     "visit_tenchibudo": "Ten Chi Budo",
     "visit_shenqi": "Shenqi",
-    "carousel_prev": "Previous projects",
-    "carousel_next": "Next projects",
     "ecommerce": {
       "title": "E-Commerce + SVG Configurator",
+      "short": "SVG Configurator",
+      "tagline": "An online store where customers design their product live, powered by an interactive SVG configurator.",
       "description": "Full e-commerce platform with an interactive SVG configurator enabling product customization.",
       "note": "Interactive demo available"
     },
     "cocktail": {
       "title": "Shake It – Your cocktails and mocktails, right in your hand",
+      "short": "Shake It",
       "tagline": "Create, organize and find all your cocktail and mocktail recipes. Manage your home bar, shopping list and favourites from your phone.",
       "description": "Shake It is the app you need to never wonder again « what can I make with what's in my bar? ». You enter the ingredients you have at home and the app shows at a glance which cocktails you can make, which are one or two ingredients away, and which require a quick shopping trip. You can also create your own recipes, save them, access them on all your devices and share them.",
       "note": "Available on Google Play. Coming soon on the App Store.",
@@ -67,6 +79,7 @@
     },
     "budo_clubs": {
       "title": "Ten Chi Budo & Shenqi club websites",
+      "short": "Budo",
       "tagline": "Three showcase websites for martial arts and health clubs, with an admin back-office to manage members, news and content.",
       "description": "Development of three websites for clubs affiliated with the Tokushima Budo Council, including Ten Chi Budo (Aikido, Kendo, Jodo) and Shenqi (Tai Chi, Qi Gong). Each site presents disciplines, dojos, schedules and news. An admin area lets club managers handle users, publish news, organise workshops and maintain club data.",
       "note": "Affiliated with the Tokushima Budo Council",
@@ -78,6 +91,7 @@
     },
     "www_dm": {
       "title": "www.dm — Why Would you Want to Date Me",
+      "short": "www.dm",
       "tagline": "A QR on the shirt, a phone scan, one question: why would you want to date me?",
       "description": "A site meant to be opened from a QR code on a t-shirt (poster, card, etc.): scan with your phone and land on a profile built around « why would you want to date me? ». Animated landing, character pages, all optimized for mobile right after the scan.",
       "note": "QR → mobile scan — dm.sparkixe.com",
@@ -88,6 +102,7 @@
     },
     "timesheet_pwa": {
       "title": "Timesheet PWA — voice input",
+      "short": "Timesheet",
       "tagline": "Log your timesheets on mobile or web, with your voice.",
       "description": "A lightweight PWA built for phones but usable on the web, for logging timesheets and plugging into an existing business application. Voice input via the microphone is the main focus, to save time in the field.",
       "note": "Mobile extension of an existing business tool",
@@ -177,6 +192,16 @@
     "links": "Links",
     "screenshots": "Screenshots",
     "privacy": "Privacy policy",
-    "delete_account": "Account deletion"
+    "delete_account": "Account deletion",
+    "type": "Type",
+    "gallery_hint": "Click an image to enlarge it.",
+    "lightbox_prev": "Previous image",
+    "lightbox_next": "Next image",
+    "lightbox_close": "Close",
+    "lightbox_zoom_in": "Zoom in",
+    "lightbox_zoom_out": "Zoom out",
+    "next_project": "Next project",
+    "cta_title": "Got a similar project in mind?",
+    "cta_button": "Let's talk"
   }
 }

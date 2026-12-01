@@ -1,14 +1,17 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { motion, useScroll, useMotionValueEvent } from "framer-motion";
 import { useState, useEffect } from "react";
+import Link from "next/link";
 import ThemeToggle from "./ui/ThemeToggle";
 import LangSwitch from "./ui/LangSwitch";
 import styles from "./Nav.module.css";
 
 export default function Nav() {
   const t = useTranslations("nav");
+  const locale = useLocale();
+  const home = `/${locale}`;
   const { scrollY } = useScroll();
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -48,20 +51,20 @@ export default function Nav() {
       transition={{ duration: 0.6, ease: "easeOut" }}
     >
       <div className={`${styles.inner} ${mobileOpen ? styles.innerMenuOpen : ""}`}>
-        <a href="#" className={styles.logo}>
+        <Link href={home} className={styles.logo}>
           SPARK<span className={styles.logoAccent}>IXE</span>
-        </a>
+        </Link>
 
         <nav className={`${styles.links} ${mobileOpen ? styles.open : ""}`}>
           {links.map((link) => (
-            <a
+            <Link
               key={link.href}
-              href={link.href}
+              href={`${home}${link.href}`}
               className={styles.link}
               onClick={() => setMobileOpen(false)}
             >
               {link.label}
-            </a>
+            </Link>
           ))}
         </nav>
 

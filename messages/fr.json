@@ -33,6 +33,17 @@
   "projects": {
     "title": "Projets",
     "subtitle": "Ce sur quoi je travaille.",
+    "eyebrow": "Sélection de réalisations",
+    "carousel_prev": "Projet précédent",
+    "carousel_next": "Projet suivant",
+    "category_ecommerce": "E-commerce",
+    "category_mobile": "App mobile",
+    "category_web": "Plateforme web",
+    "category_pwa": "PWA",
+    "category_site": "Site web",
+    "cta_title": "Votre projet pourrait être le prochain.",
+    "cta_text": "Site, application mobile ou outil métier : parlons de ce que vous voulez construire.",
+    "cta_button": "Démarrer un projet",
     "status_completed": "Terminé",
     "status_in_progress": "En cours",
     "view_project": "Voir le projet",
@@ -42,15 +53,16 @@
     "app_store": "Bientôt sur l'App Store",
     "visit_tenchibudo": "Ten Chi Budo",
     "visit_shenqi": "Shenqi",
-    "carousel_prev": "Projets précédents",
-    "carousel_next": "Projets suivants",
     "ecommerce": {
       "title": "E-Commerce + Configurateur SVG",
+      "short": "Configurateur SVG",
+      "tagline": "Une boutique en ligne où le client dessine son produit en direct, grâce à un configurateur SVG interactif.",
       "description": "Plateforme e-commerce complète avec un configurateur SVG interactif permettant la personnalisation de produits.",
       "note": "Démo interactive disponible"
     },
     "cocktail": {
       "title": "Shake It – Tes cocktails et mocktails, bien en main",
+      "short": "Shake It",
       "tagline": "Crée, organise et retrouve toutes tes recettes de cocktails et mocktails. Gère ton bar à la maison, ta liste de courses et tes favoris depuis ton téléphone.",
       "description": "Shake It est l'app qu'il te faut pour ne plus jamais te demander « qu'est-ce que je peux faire avec ce qu'il y a dans mon bar ? ». Tu renseignes les ingrédients que tu as chez toi et l'app te montre en un coup d'œil les cocktails que tu peux faire, ceux à un ou deux ingrédients près, et ceux pour lesquels il faudra compléter la liste. Tu peux aussi créer tes propres recettes, les enregistrer, les retrouver sur tous tes appareils et les partager.",
       "note": "Disponible sur Google Play. Bientôt sur l'App Store.",
@@ -67,6 +79,7 @@
     },
     "budo_clubs": {
       "title": "Sites web clubs Ten Chi Budo & Shenqi",
+      "short": "Budo",
       "tagline": "Trois sites vitrines pour des clubs d'arts martiaux et de santé, avec back-office admin pour gérer membres, actualités et contenus.",
       "description": "Création de trois sites web pour des clubs affiliés au Tokushima Budo Council, notamment Ten Chi Budo (Aïkido, Kendo, Jodo) et Shenqi (Tai Chi, Qi Gong). Chaque site présente les disciplines, les dojos, les horaires et les actualités. Un espace admin permet aux responsables de gérer les utilisateurs, publier des news, organiser les stages et maintenir les données du club.",
       "note": "Affiliés au Tokushima Budo Council",
@@ -78,6 +91,7 @@
     },
     "www_dm": {
       "title": "www.dm — Why Would you Want to Date Me",
+      "short": "www.dm",
       "tagline": "Un QR sur le t-shirt, un scan avec le tel, une question : pourquoi voudrais-tu me dater ?",
       "description": "Site fait pour être ouvert via un QR code imprimé sur un t-shirt (ou affiche, carte, etc.) : on scanne avec le téléphone et on arrive sur un profil avec la question « pourquoi voudrais-tu me dater ? ». Landing animée, fiches personnage, tout est pensé pour la lecture mobile après le scan.",
       "note": "QR → scan mobile — dm.sparkixe.com",
@@ -88,6 +102,7 @@
     },
     "timesheet_pwa": {
       "title": "PWA Timesheet — saisie vocale",
+      "short": "Timesheet",
       "tagline": "Encodez vos timesheets sur mobile ou web, avec la voix.",
       "description": "Application PWA légère, pensée pour le téléphone mais utilisable sur le web, qui permet d'encoder des timesheets et s'intègre à un logiciel métier existant. L'accent est mis sur la saisie vocale via le micro pour gagner du temps sur le terrain.",
       "note": "Extension mobile d'un outil métier existant",
@@ -177,6 +192,16 @@
     "links": "Liens",
     "screenshots": "Captures d'écran",
     "privacy": "Politique de confidentialité",
-    "delete_account": "Suppression de compte"
+    "delete_account": "Suppression de compte",
+    "type": "Type",
+    "gallery_hint": "Cliquez sur une image pour l'agrandir.",
+    "lightbox_prev": "Image précédente",
+    "lightbox_next": "Image suivante",
+    "lightbox_close": "Fermer",
+    "lightbox_zoom_in": "Zoomer",
+    "lightbox_zoom_out": "Dézoomer",
+    "next_project": "Projet suivant",
+    "cta_title": "Un projet dans le même esprit ?",
+    "cta_button": "Parlons-en"
   }
 }

@@ -3,6 +3,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations } from "next-intl/server";
 import { ThemeProvider } from "next-themes";
 import { notFound } from "next/navigation";
+import NextTopLoader from "nextjs-toploader";
 import { routing } from "@/i18n/routing";
 import { hreflangLanguages } from "@/lib/hreflang";
 import { getSiteUrl } from "@/lib/site-url";
@@ -77,6 +78,7 @@ export default async function LocaleLayout({ children, params }: Props) {
           enableSystem={false}
         >
           <NextIntlClientProvider messages={messages}>
+            <NextTopLoader color="#E8A838" height={3} showSpinner={false} shadow={false} />
             <SparkBackground />
             <Nav />
             <PageTransition>{children}</PageTransition>
